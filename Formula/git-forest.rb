@@ -1,16 +1,16 @@
 class GitForest < Formula
   desc "Multi-repo worktree orchestrator for parallel development"
   homepage "https://github.com/dliv/workforest"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/dliv/workforest/releases/download/v#{version}/git-forest-aarch64-apple-darwin.tar.gz"
-      sha256 "98be650a82958b562b95973e7d888486044462058ea48990cc5bbc5376824350"
+      sha256 "e25f3fb335f7a8a3de6e3aa3826d83e183f2e6b221e841f9cbff325d50bd2c88"
     elsif Hardware::CPU.intel?
       url "https://github.com/dliv/workforest/releases/download/v#{version}/git-forest-x86_64-apple-darwin.tar.gz"
-      sha256 "676f27a958a19dbca779bcdcd47c921c4af85f45c3b9505f468aaf3499164ca5"
+      sha256 "750ab24def3ee1911282c3492bf7837d4581a68aa6d5dd4da2a35d81e3a362d0"
     end
   end
 
